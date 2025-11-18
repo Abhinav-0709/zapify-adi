@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhinav Gupta - MERN Stack Developer</title>
+    <style>
+        /* --- Basic Setup --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- Resume Container --- */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- Header --- */
+        .header {
+            text-align: center;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: #2c3e50;
+            font-weight: 700;
+        }
+
+        .header .tagline {
+            font-size: 1.2em;
+            color: #e74c3c;
+            font-weight: 600;
+            margin: 5px 0;
+        }
+
+        .header .contact-info {
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        .header .contact-info span {
+            margin: 0 10px;
+            white-space: nowrap;
+        }
+
+        .header .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .header .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Section Styling --- */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            font-size: 1.75em;
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        /* --- Summary --- */
+        .summary p {
+            font-size: 1.05em;
+            margin-bottom: 10px;
+        }
+
+        /* --- Skills --- */
+        .skills-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: #f9f9f9;
+            border: 1px solid #eee;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            font-size: 1.05em;
+        }
+
+        .skills-list li strong {
+            color: #2c3e50;
+            display: inline-block;
+            min-width: 220px;
+            /* Aligns the descriptions */
+        }
+
+        /* --- Experience & Projects --- */
+        .item {
+            margin-bottom: 25px;
+        }
+
+        .item h3 {
+            font-size: 1.4em;
+            color: #2c3e50;
+            margin-bottom: 2px;
+            font-weight: 600;
+        }
+
+        .item .sub-heading {
+            font-size: 1.05em;
+            color: #555;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .item .date {
+            font-size: 1em;
+            color: #777;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .item ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .item li,
+        .item p {
+            font-size: 1.05em;
+            margin-bottom: 10px;
+        }
+
+        .item .tech-stack {
+            font-size: 1em;
+            background: #fdfdfd;
+            border: 1px solid #f0f0f0;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        /* --- Education & Certs --- */
+        .education-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            /* Two-column layout */
+            gap: 30px;
+        }
+
+        .education-item h3,
+        .certs-list h3,
+        .additional-info h3 {
+            font-size: 1.4em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .education-item .institution {
+            font-size: 1.05em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .education-item .date {
+            font-size: 1em;
+            color: #777;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .education-item .grade {
+            font-size: 1.05em;
+            color: #555;
+        }
+
+        .certs-list ul,
+        .additional-info ul {
+            padding-left: 20px;
+            font-size: 1.05em;
+        }
+
+        .certs-list li,
+        .additional-info li {
+            margin-bottom: 8px;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 15px;
+            }
+
+            .header h1 {
+                font-size: 2.2em;
+            }
+
+            .header .tagline {
+                font-size: 1.1em;
+            }
+
+            .header .contact-info span {
+                display: block;
+                margin: 5px 0;
+            }
+
+            .education-grid {
+                grid-template-columns: 1fr;
+                /* Stack columns on mobile */
+                gap: 20px;
+            }
+
+            .skills-list li strong {
+                display: block;
+                /* Stack skill title and description */
+                min-width: auto;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>ABHINAV GUPTA</h1>
+            <p class="tagline">MERN STACK DEVELOPER | AI ENTHUSIAT | n8n Automator</p>
+            <div class="contact-info">
+                <span>BHAGALPUR, BIHAR</span> |
+                <span>+91 87577 36901</span> |
+                <span>mrxsahil247@gmail.com</span> |
+                <span><a href="#" target="_blank">LINKEDIN</a></span> |
+                <span><a href="#" target="_blank">GitHub</a></span>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="section summary">
+                <h2>SUMMARY</h2>
+                <p>I am a full-stack developer specializing in the MERN stack (MongoDB, Express, React, Node.js) with a
+                    strong focus on Al integration.</p>
+                <p>I build intelligent SaaS products and modern web applications, taking projects from initial concept
+                    to full deployment.</p>
+                <p>I also leverage automation tools like n8n to create efficient and powerful backend workflows.</p>
+                <p>I am a collaborative partner focused on bringing your complex ideas to life.</p>
+            </section>
+
+            <section class="section">
+                <h2>TECHNICAL SKILLS</h2>
+                <ul class="skills-list">
+                    <li><strong>Programming Languages:</strong> JavaScript (Advanced), Python (Basics with DSA, ML/DL),
+                        Java</li>
+                    <li><strong>Frontend Frameworks & Libraries:</strong> React.js, GSAP, Framer Motion, Tailwind CSS
+                    </li>
+                    <li><strong>Backend & Databases:</strong> Node.js, Express, MongoDB, MySQL, RESTful APIs</li>
+                    <li><strong>Al & Automation:</strong> Al Integration, n8n (Workflow Automation)</li>
+                    <li><strong>Full Stack Expertise:</strong> MERN Stack (MongoDB, Express, React, Node.js) - Fully
+                        Proficient</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>PROFESSIONAL EXPERIENCE</h2>
+
+                <div class="item">
+                    <h3>AI/ML Intern</h3>
+                    <p class="sub-heading">Al & Cloud Virtual Internship - Microsoft & AICTE</p>
+                    <p class="date">MAY 2025 - June 2025</p>
+                    <ul>
+                        <li>Completed a 4-week internship focused on Al, Machine Learning, Deep Learning, and Generative
+                            Al using Microsoft Azure.</li>
+                        <li>Gained hands-on experience through real-world projects, supervised learning (classification
+                            & regression), unsupervised learning, computer vision, and neural networks.</li>
+                        <li>Participated in expert-led masterclasses and earned a co-branded certificate.</li>
+                    </ul>
+                </div>
+
+                <div class="item">
+                    <h3>Web Developer Intern - Vault of Code</h3>
+                    <p class="sub-heading">Internship - VaultofCode (AICTE Approved)</p>
+                    <p class="date">Aug 2025 - Sep 2025</p>
+                    <ul>
+                        <li>Collaborated on client projects to design and develop responsive, visually appealing, and
+                            user-friendly landing pages.</li>
+                        <li>Implemented modern UI/UX principles, optimized websites for performance, and ensured
+                            cross-browser compatibility.</li>
+                        <li>Gained hands-on experience in translating client requirements into functional, aesthetic web
+                            solutions using HTML, CSS, JavaScript, and integrated animations and interactive elements
+                            for enhanced engagement.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>PROJECTS</h2>
+
+                <div class="item">
+                    <h3>CAMPUS-COPILOT:</h3>
+                    <p class="date">MAY 2025</p>
+                    <p>Description: A full-stack Al-powered campus assistant that provides information and support
+                        through a web interface. It leverages a knowledge base and various Al models to answer user
+                        queries. It also work as a ERP System for the colleges</p>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> React, Vite, Tailwind CSS, Node.js, Express,
+                        Supabase, ChromaDB, Lang Chain, OpenAl, and TypeScript. (Team Project)</p>
+                </div>
+
+                <div class="item">
+                    <h3>BookVerse - An Al-Powered Book Review Platform</h3>
+                    <p class="date">Sep 2025</p>
+                    <p>Description: A full-stack MERN app where users review books and engage with a community. It
+                        integrates Al to generate personalized recommendations based on ratings and to summarize long
+                        reviews.</p>
+                    <p>Impact: The platform provides a smart, centralized hub for readers, using Al to drive
+                        personalized book discovery and improve user engagement.</p>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> MERN Stack (MongoDB, Express, React, Node.js), Al
+                        Integration, Tailwind CSS, RESTful APIs.</p>
+                </div>
+
+                <div class="item">
+                    <h3>Al-Powered Invoice Generator</h3>
+                    <p>An n8n workflow that uses an Al model to read project data, extract billable items and hours, and
+                        automatically populate a professional invoice template.</p>
+                    <p>Impact: This automation saves hours of administrative work, ensures billing accuracy, and allows
+                        for faster invoice dispatch and payment.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>EDUCATION & ADDITIONAL INFO</h2>
+
+                <div class="education-grid">
+
+                    <div>
+                        <div class="education-item">
+                            <h3>Bachelor of TECH in CSE</h3>
+                            <p class="institution">ROORKEE INSTITUE OF TECHNOLOGY</p>
+                            <p class="date">AUG 2024 - JULY 2028 (ongoing)</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h3>SENIOR SECONDAY(12 GRADE)</h3>
+                            <p class="institution">SAINT JOSEPH'S SCHOOL NTPC KAHALGAON</p>
+                            <p class="grade">CGPA-7.5/10</p>
+                        </div>
+
+                        <div class="additional-info" style="margin-top: 20px;">
+                            <h3>LANGUAGES</h3>
+                            <ul>
+                                <li>HINDI & ENGLISH</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="certs-list">
+                        <h3>CERTIFICATES</h3>
+                        <ul>
+                            <li>Responsive Web Design - FreeCodeCamp</li>
+                            <li>MongoDB Basics - MongoDB</li>
+                            <li>Fundamentals of C - IIT Bombay</li>
+                            <li>Frontend Dev - GeeksforGeeks (Oct 2025)</li>
+                            <li>Software Engineer Stimulation - ForageXJPMorgan</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>
